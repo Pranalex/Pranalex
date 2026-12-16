@@ -19,10 +19,6 @@ For work, I help businesses put AI to use in sales, marketing and operations.
 </tr>
 </table>
 
-#### Tools I use most
-
-<img src="assets/tools.svg" alt="Python, Swift, TypeScript, Astro, Cloudflare, n8n, Claude Code">
-
 <br>
 
 <a href="https://praneethbheema.com"><img src="assets/website.svg" alt="praneethbheema.com"></a>
